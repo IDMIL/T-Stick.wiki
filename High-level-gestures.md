@@ -22,5 +22,5 @@
 |/instrument/squeez                  | float      |   0  |   1                           | Same as pressure for now
 |/instrument/rest                    | float      |   0  |   1                           | High when interaction activity is low
 |/instrument/effort                  | float      |   0  |   1                           | High when interaction activity is high
-|/instrument/eggbeater               | float      |   0  |   1                           | 
-|/instrument/eggwhip                 | float      |   0  |   1                           | 
+|/instrument/eggbeater               | float      |   0  |   1                           | TBD
+|/instrument/eggwhip                 | float      |   0  |   1                           | TBD
